@@ -1,0 +1,17 @@
+﻿@model RentalCars.Models.Car
+
+<h2>Book Car</h2>
+
+<div class="card">
+    <h3>@Model.Model</h3>
+    <p>Rent: ₹@Model.Rent</p>
+    <p>@Model.Description</p>
+
+    <form method="post" asp-action="ConfirmBooking">
+        <input type="hidden" name="carId" value="@Model.Id" />
+        <input type="email" name="email" placeholder="Enter Your Email" required />
+        <button type="submit">Confirm Booking</button>
+    </form>
+</div>
+
+

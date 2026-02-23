@@ -1,0 +1,30 @@
+﻿@model List<RentalCars.Models.Car>
+
+<div class="container mt-4">
+    <h2 class="text-center mb-4 fw-bold">Available Cars</h2>
+
+    <div class="row">
+        @foreach (var car in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-lg border-0 rounded-4">
+                    <!-- Replace static URL with dynamic ImageUrl -->
+                    <img src="@car.ImageUrl" class="card-img-top rounded-top-4" alt="@car.Model" />
+
+
+
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">@car.Model</h5>
+                        <p class="card-text">@car.Description</p>
+                        <h6 class="text-primary fw-bold">₹@car.Rent / day</h6>
+
+                        <a asp-action="Book" asp-route-id="@car.Id"
+                           class="btn btn-dark w-100 mt-2">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

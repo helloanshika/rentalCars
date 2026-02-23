@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\agnih\\source\\repos\\RentalCars\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\views\\mycars\\addingcars.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:views\\mycars\\addingcars.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\views\\mycars\\carlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:views\\mycars\\carlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\views\\car\\carlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:views\\car\\carlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\models\\appdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:models\\appdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|c:\\users\\agnih\\source\\repos\\rentalcars\\controllers\\mycarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0843FF09-805A-60A2-5CFA-54BC886748A8}|RentalCars.csproj|solutionrelative:controllers\\mycarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CarController.cs",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Controllers\\CarController.cs",
+              "RelativeToolTip": "Controllers\\CarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:54:29.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:43:00.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarList.cshtml",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Views\\Car\\CarList.cshtml",
+              "RelativeDocumentMoniker": "Views\\Car\\CarList.cshtml",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Views\\Car\\CarList.cshtml",
+              "RelativeToolTip": "Views\\Car\\CarList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T08:47:53.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarList.cshtml",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Views\\MyCars\\CarList.cshtml",
+              "RelativeDocumentMoniker": "Views\\MyCars\\CarList.cshtml",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Views\\MyCars\\CarList.cshtml",
+              "RelativeToolTip": "Views\\MyCars\\CarList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T08:47:48.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddingCars.cshtml",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Views\\MyCars\\AddingCars.cshtml",
+              "RelativeDocumentMoniker": "Views\\MyCars\\AddingCars.cshtml",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Views\\MyCars\\AddingCars.cshtml",
+              "RelativeToolTip": "Views\\MyCars\\AddingCars.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T08:45:09.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyCarsController.cs",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Controllers\\MyCarsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MyCarsController.cs",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Controllers\\MyCarsController.cs",
+              "RelativeToolTip": "Controllers\\MyCarsController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:35:54.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Models\\Car.cs",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Models\\Car.cs",
+              "RelativeToolTip": "Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:35:22.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDb.cs",
+              "DocumentMoniker": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Models\\AppDb.cs",
+              "RelativeDocumentMoniker": "Models\\AppDb.cs",
+              "ToolTip": "C:\\Users\\agnih\\source\\repos\\RentalCars\\Models\\AppDb.cs",
+              "RelativeToolTip": "Models\\AppDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:32:21.829Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

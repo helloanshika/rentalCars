@@ -1,0 +1,24 @@
+﻿@using RentalCars.Models
+@model User
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">   <!-- Controls width -->
+            
+            <div class="card p-4 shadow-lg">
+                <h2 class="mb-4 text-center">Register</h2>
+
+                <form method="post">       
+                    <input class="form-control mb-3" placeholder="Full Name" name="fullname" asp-for="Name" />
+                <input class="form-control mb-3" placeholder="City" name="city"  asp-for="City"/>
+                <input class="form-control mb-3" placeholder="Phone Number"  name="phonenumber" asp-for="Phone"/>
+                <input class="form-control mb-3" placeholder="Email"  name="email" asp-for="Email"/>
+
+                <button class="btn btn-primary w-100">Register</button>
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</div>
